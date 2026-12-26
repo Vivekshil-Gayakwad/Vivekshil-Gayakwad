@@ -1,0 +1,216 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="35%" stop-color="#171717"/>
+      <stop offset="65%" stop-color="#8a6500"/>
+      <stop offset="100%" stop-color="#ffcc00"/>
+      <animateTransform attributeName="gradientTransform"
+        type="rotate" from="0 .5 .5" to="360 .5 .5"
+        dur="18s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4a3"/>
+      <stop offset="25%" stop-color="#ffd700"/>
+      <stop offset="55%" stop-color="#b88600"/>
+      <stop offset="80%" stop-color="#ffcc00"/>
+      <stop offset="100%" stop-color="#654400"/>
+    </linearGradient>
+
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#777777"/>
+      <stop offset="22%" stop-color="#303030"/>
+      <stop offset="50%" stop-color="#101010"/>
+      <stop offset="75%" stop-color="#454545"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#404040"/>
+      <stop offset="40%" stop-color="#151515"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <linearGradient id="shine">
+      <stop offset="0%" stop-color="#ffcc00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff4a3" stop-opacity=".3"/>
+      <stop offset="100%" stop-color="#ffcc00" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#ffcc00" stop-opacity=".6"/>
+      <stop offset="100%" stop-color="#ffcc00" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="shadow">
+      <feDropShadow dx="8" dy="12" stdDeviation="12"
+        flood-color="#000000" flood-opacity=".8"/>
+    </filter>
+  </defs>
+
+  <!-- Transforming background -->
+  <rect width="1200" height="400" fill="url(#bg)"/>
+
+  <!-- Flowing cinematic light -->
+  <path d="M-300 400 L350 0 H520 L-100 400Z"
+    fill="url(#shine)">
+    <animateTransform attributeName="transform"
+      type="translate" from="-500 0" to="1500 0"
+      dur="7s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Smooth diagonal accents -->
+  <path d="M650 0 L470 400" stroke="#ffcc00"
+    stroke-width="2" opacity=".35"/>
+  <path d="M680 0 L500 400" stroke="#ffcc00"
+    stroke-width="1" opacity=".2"/>
+
+  <ellipse cx="925" cy="200" rx="290" ry="195"
+    fill="url(#halo)">
+    <animate attributeName="opacity"
+      values=".5;1;.5" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Text section -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="75" y="170" font-size="45" font-weight="600"
+      fill="#ffffff" letter-spacing="3">Hi, I'm</text>
+
+    <text x="70" y="275" font-size="110" font-weight="900"
+      fill="url(#gold)" stroke="#ffe066" stroke-width="1"
+      filter="url(#shadow)">VIVEK</text>
+
+    <rect x="77" y="300" width="330" height="5" rx="2.5"
+      fill="url(#gold)">
+      <animate attributeName="width" values="180;330;180"
+        dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Floating 3D robot -->
+  <g transform="translate(730 35)" filter="url(#shadow)">
+    <animateTransform attributeName="transform"
+      type="translate" values="730 35;730 25;730 35"
+      dur="4s" repeatCount="indefinite"/>
+
+    <!-- Rear mechanical body -->
+    <path d="M75 255 L120 232 H245 L292 258
+      L325 330 H40Z" fill="url(#metal)"
+      stroke="#555" stroke-width="3"/>
+
+    <!-- Shoulder armor -->
+    <path d="M75 255 L120 248 L135 330 H40Z"
+      fill="url(#gold)" stroke="#765500" stroke-width="3"/>
+    <path d="M245 248 L292 258 L325 330 H230Z"
+      fill="url(#gold)" stroke="#765500" stroke-width="3"/>
+
+    <!-- Neck -->
+    <rect x="145" y="222" width="75" height="75" rx="12"
+      fill="url(#metal)" stroke="#666" stroke-width="3"/>
+    <path d="M151 247 H215 M151 260 H215 M151 273 H215"
+      stroke="#888" stroke-width="4"/>
+
+    <!-- Head outer shell -->
+    <path d="M78 72 Q85 32 130 20 L225 20
+      Q270 27 285 65 L300 151 L278 210
+      L231 248 L133 248 L85 210 L62 151Z"
+      fill="url(#gold)" stroke="#ffe066" stroke-width="3"/>
+
+    <!-- Head top 3D bevel -->
+    <path d="M78 72 L130 20 L225 20 L285 65
+      L248 82 L113 82Z" fill="url(#metal)"
+      stroke="#888" stroke-width="2"/>
+
+    <!-- Top central armor -->
+    <path d="M130 20 H225 L242 53 L218 68 H140
+      L115 53Z" fill="url(#gold)" stroke="#e5b800"
+      stroke-width="2"/>
+
+    <!-- Side armor -->
+    <path d="M78 72 L113 82 L105 170 L132 218
+      L85 210 L62 151Z" fill="url(#metal)"
+      stroke="#a67c00" stroke-width="3"/>
+
+    <path d="M285 65 L248 82 L258 170 L231 218
+      L278 210 L300 151Z" fill="url(#metal)"
+      stroke="#a67c00" stroke-width="3"/>
+
+    <!-- Face plate -->
+    <path d="M113 82 Q180 65 248 82
+      L258 170 L230 218 L133 218 L105 170Z"
+      fill="url(#face)" stroke="#777" stroke-width="3"/>
+
+    <!-- Visor -->
+    <path d="M113 103 Q180 86 248 103
+      L246 150 Q180 169 116 150Z"
+      fill="#050505" stroke="#5c4a13" stroke-width="3"/>
+
+    <!-- Glowing eyes -->
+    <g filter="url(#glow)" fill="#ffcc00">
+      <path d="M122 115 L168 124 L163 141 L127 135Z"/>
+      <path d="M239 115 L193 124 L198 141 L234 135Z"/>
+      <animate attributeName="opacity"
+        values="1;1;.35;1;1" dur="5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Nose armor -->
+    <path d="M180 137 L194 166 L180 176 L166 166Z"
+      fill="url(#metal)" stroke="#666" stroke-width="2"/>
+
+    <!-- Mouth grille -->
+    <path d="M139 181 L180 190 L222 181
+      L214 207 L147 207Z"
+      fill="#080808" stroke="#777" stroke-width="2"/>
+
+    <path d="M151 190 L155 201 M165 193 L168 203
+      M180 195 V205 M195 193 L192 203
+      M209 190 L205 201"
+      stroke="#ffcc00" stroke-width="4"/>
+
+    <!-- Jaw armor -->
+    <path d="M105 170 L133 218 H230 L258 170
+      L242 220 L218 240 H145 L120 220Z"
+      fill="url(#gold)" stroke="#b88600" stroke-width="2"/>
+
+    <!-- Mechanical ear joints -->
+    <g fill="url(#metal)" stroke="#ffcc00" stroke-width="4">
+      <circle cx="66" cy="135" r="24"/>
+      <circle cx="296" cy="135" r="24"/>
+    </g>
+
+    <g fill="url(#gold)">
+      <circle cx="66" cy="135" r="11"/>
+      <circle cx="296" cy="135" r="11"/>
+    </g>
+
+    <!-- Forehead illuminated strip -->
+    <path d="M151 62 H210" stroke="#fff3a0"
+      stroke-width="5" stroke-linecap="round" filter="url(#glow)">
+      <animate attributeName="opacity"
+        values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Chest core -->
+    <circle cx="181" cy="309" r="23"
+      fill="#111" stroke="url(#gold)" stroke-width="6"/>
+    <circle cx="181" cy="309" r="12"
+      fill="#ffcc00" filter="url(#glow)">
+      <animate attributeName="r" values="10;14;10"
+        dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Border -->
+  <rect x="2" y="2" width="1196" height="396" rx="18"
+    fill="none" stroke="#ffcc00" stroke-width="3" opacity=".65"/>
+</svg>
