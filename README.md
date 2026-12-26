@@ -1,4 +1,6 @@
-<h1 align="center">👋 Hi, I'm Vivek</h1>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Hi, I'm Vivek"/>
+</p>
 
 
 ## 👨‍💻 About Me
