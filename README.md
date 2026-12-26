@@ -39,20 +39,6 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql" />
 </p>
 
-### 🤖 Artificial Intelligence & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
-</p>
-
-### 📚 Libraries & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" />
-</p>
-
----
-
 ## 🔗 My Profiles
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vivekshil-Gayakwad)
@@ -87,12 +73,12 @@
 - Full-Stack Web Development
 - Machine Learning Projects
 - Open Source Contributions
-
+  
 ---
 
-## 📈 My Contributions
+## 📊 My 3D Contributions
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vivekshil-Gayakwad&theme=tokyo-night)
+![3D Contribution Graph](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ---
 
