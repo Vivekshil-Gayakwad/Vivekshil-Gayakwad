@@ -1,19 +1,22 @@
-<h1 align="center">👋 Hi, I'm Vivek!</h1>
+<h1 align="center">👋 Hi, I'm Vivekshil Gayakwad</h1>
 
 <h3 align="center">
 🎓 CSE (AI) Student at VIT Pune
 </h3>
+
+<p align="center">
+💻 Aspiring Software Developer | 🚀 Tech Enthusiast
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science and Engineering (AI) student at VIT Pune
-- 🤖 Interested in Artificial Intelligence and Machine Learning
 - 🌱 Currently learning Java, DSA and Web Development
-- 💻 Exploring Full-Stack Development
-- 🚀 Passionate about building innovative projects
+- 💻 Interested in Full-Stack Development
 - 🧠 Improving my problem-solving skills
+- 🚀 Passionate about building innovative projects
 - 🤝 Open to collaboration on interesting projects
 - 📍 India
 
@@ -21,7 +24,7 @@
 
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
+### 💻 Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js" />
@@ -39,9 +42,13 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql" />
 </p>
 
-## 🔗 My Profiles
+---
+
+## 🔗 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vivekshil-Gayakwad)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/vivekshil-gayakwad)
 
 ---
 
@@ -60,23 +67,29 @@
 ## 💻 Most Used Languages
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vivekshil-Gayakwad&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vivekshil-Gayakwad&layout=compact&theme=tokyonight&langs_count=8" />
 </p>
 
 ---
 
-## 🏆 Currently Working On
+## 🏆 Currently Learning
 
-- Artificial Intelligence and Machine Learning
-- Java Programming and OOP
-- Data Structures and Algorithms
-- Full-Stack Web Development
-- Machine Learning Projects
-- Open Source Contributions
-  
+- Java Programming
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms (DSA)
+- Web Development
+- Machine Learning Fundamentals
+- Full-Stack Development
+
 ---
 
-## 📊 My 3D Contributions
+## 📈 Contribution Graph 
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vivekshil-Gayakwad&theme=tokyo-night)
+
+---
+
+## 🌟 3D Contribution Graph
 
 ![3D Contribution Graph](./profile-3d-contrib/profile-night-rainbow.svg)
 
