@@ -45,7 +45,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Vivekshil-Gayakwad&show_icons=true&theme=tokyonight" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Vivekshil-Gayakwad&show_icons=true&theme=tokyonight" />
 </p>
 
 
@@ -57,11 +57,10 @@
 </p>
 
 
-
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vivekshil-Gayakwad&theme=tokyonight" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vivekshil-Gayakwad&layout=compact&theme=tokyonight" />
 </p>
 
 
